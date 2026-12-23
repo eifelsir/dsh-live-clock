@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Live Clock (dsh-live-clock)",
+    "description": "Prepends one line with the current local time to each request of bound sessions, stripping cache hints and skipping auxiliary calls by default. Only bound sessions are touched; toggle in the session header, /liveclock, or Settings.",
+    "detail": "README.md"
+  }
+}

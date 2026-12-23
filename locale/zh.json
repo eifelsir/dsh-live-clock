@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "实时时钟 (dsh-live-clock)",
+    "description": "为指定的会话在每次请求的上下文最前面加入一行当前本地时间，默认移除缓存提示并跳过辅助请求。只影响已绑定的会话，支持会话标题栏开关、/liveclock 命令和设置页。",
+    "detail": "README.md"
+  }
+}

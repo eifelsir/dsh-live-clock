@@ -1,0 +1,8 @@
+# dsh-live-clock bundle layer.
+#
+# One row mounts the host half (index.js) as a plain Cordis plugin. The
+# package.json `dsh.client` declaration makes the web shell load client.js as
+# the browser half of that same row.
+- insert:
+    - id: dsh-live-clock
+      name: dsh-live-clock
